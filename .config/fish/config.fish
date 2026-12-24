@@ -11,8 +11,8 @@ function y
 end
 
 
-set -gx EDITOR code
-set -gx VISUAL code
+set -gx EDITOR nvim
+set -gx VISUAL nvim
 
 
 fzf --fish | source
