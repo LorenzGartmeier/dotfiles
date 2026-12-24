@@ -35,7 +35,7 @@
     }
 
     window-rule {
-        match app-id="vscodium"
+        match app-id="codium"
         opacity 0.80
         draw-border-with-background false
         background-effect {
