@@ -1,0 +1,57 @@
+
+# vim:fileencoding=utf-8:foldmethod=marker
+
+# --- Fonts ---
+font_family      monospace
+bold_font        auto
+italic_font      auto
+bold_italic_font auto
+font_size        10.0
+
+# --- Window & Appearance ---
+remember_window_size  no
+initial_window_width  100c
+initial_window_height 30c
+placement_strategy    center
+hide_window_decorations no
+# wayland_titlebar_color  system
+background_opacity    0.8
+dynamic_background_opacity yes
+
+# --- Cursor ---
+cursor_shape           underline
+cursor_underline_thickness 1.5
+cursor_blink_interval  0
+cursor_stop_blinking_after 0
+
+# --- Scrollback & Mouse ---
+scrollback_lines       10000
+wheel_scroll_multiplier 3.0
+mouse_hide_wait        0.1
+copy_on_select         clipboard
+select_by_word_characters ,│`|:"' ()[]{}<>
+
+# --- tmux & Linux Integration ---
+# Avoid setting TERM=xterm-256color manually; kitty sets xterm-kitty properly.
+# Use kitty's remote control if tmux ever needs to query colors/capabilities:
+allow_remote_control   yes
+term                   xterm-kitty
+
+# Disable kitty's built-in tab bar since tmux handles your tabs/panes
+tab_bar_style          hidden
+
+# --- Keybindings (matching your Alacritty setup) ---
+map ctrl+shift+c       copy_to_clipboard
+map ctrl+shift+v       paste_from_clipboard
+map shift+page_up      scroll_page_up
+map shift+page_down    scroll_page_down
+map shift+home         scroll_home
+map shift+end          scroll_end
+map ctrl+0             change_font_size all 0
+
+
+
+# BEGIN_KITTY_THEME
+# Desert Night
+include current-theme.conf
+# END_KITTY_THEME

@@ -1,0 +1,11 @@
+[mgr]
+ratio          = [ 1, 2, 3 ]
+linemode = "size_and_mtime"
+show_hidden    = true
+
+[opener]
+
+edit = [
+	{ run = "nvim %s", block = true, for = "unix" },
+	{ run = "%EDITOR% %s", block = true, for = "windows" },
+]
